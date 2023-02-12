@@ -28,3 +28,17 @@
 | --- | --- |
 |  |  |
 |  |  |
+
+# **Player_Database**
+
+| **Responsibilities** | **Collaborators** |
+| --- | --- |
+|  |  |
+|  |  |
+
+# **Owner**
+
+| **Responsibilities** | **Collaborators** |
+| --- | --- |
+|  |  |
+|  |  |
