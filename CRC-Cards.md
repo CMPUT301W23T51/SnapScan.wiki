@@ -1,4 +1,4 @@
-# **QR_ODE**
+# **QR_CODE**
 
 | **Responsibilities** | **Collaborators** |
 | --- | --- |
@@ -13,6 +13,13 @@
 |  |  |
 
 # **COLLECTION**
+
+| **Responsibilities** | **Collaborators** |
+| --- | --- |
+|  |  |
+|  |  |
+
+# **PLAYER**
 
 | **Responsibilities** | **Collaborators** |
 | --- | --- |
