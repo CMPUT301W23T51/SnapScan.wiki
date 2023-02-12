@@ -1,6 +1,6 @@
-**## QR_CODE**
+**QR_CODE**
 
-| # **Responsibilities** | # **Collaborators** |
+| **Responsibilities** | **Collaborators** |
 | --- | --- |
 |  |  |
 |  |  |
