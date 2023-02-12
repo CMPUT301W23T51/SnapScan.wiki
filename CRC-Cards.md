@@ -2,10 +2,10 @@
 
 | **Responsibilities** | **Collaborators** |
 | --- | --- |
-| Scan QR codes | Player |
-| Record a photo of the location or object | Collection |
-| Record the geolocation of the location or object | QR_Database |
-| Make a unique username |  |
+| Scans QR codes | Player |
+| Records a photo of the location or object | Collection |
+| Records the geolocation of the location or object | QR_Database |
+| Makes a unique username |  |
 | Does not record geolocation for privacy reasons |  |
 
 # **QR_Database**
