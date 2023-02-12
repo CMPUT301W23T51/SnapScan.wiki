@@ -22,7 +22,7 @@
 |  |  |
 |  |  |
 
-# **PLAYER**
+# **Player**
 
 | **Responsibilities** | **Collaborators** |
 | --- | --- |
