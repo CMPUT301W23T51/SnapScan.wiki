@@ -2,5 +2,5 @@
 
 | **Responsibilities** | **Collaborators** |
 | --- | --- |
-|  |  |
-|  |  |
+| Record a photo of the location |  |
+|                                |  |
