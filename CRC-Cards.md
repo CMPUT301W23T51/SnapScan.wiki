@@ -1,1 +1,6 @@
-CRC Cards
+**## QR_CODE**
+
+| # **Responsibilities** | # **Collaborators** |
+| --- | --- |
+|  |  |
+|  |  |
