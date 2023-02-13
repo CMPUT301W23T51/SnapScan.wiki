@@ -3,6 +3,6 @@
 | Suvan Iyer | Suvan Iyer| ssiyer|
 | Prabhjot Singh Gandhi| Prabhjo1| Prabhjo1|
 | Varun Kumaravel| vk-varun| varunk26|
-| Anant Bhide | anabhide | Bhide|
+| Anant Bhide | anabhide | bhide|
 | Rachel Nguyen | RN6401| pmn |
 | Arsh Arora | ARSH-ualberta |aaarora|
