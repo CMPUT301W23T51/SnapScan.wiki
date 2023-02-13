@@ -8,3 +8,5 @@
 | Arsh Arora | ARSH-ualberta |aaarora|
 
 # **Meeting Minutes**
+
+7th February 2023
