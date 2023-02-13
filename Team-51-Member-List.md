@@ -6,3 +6,5 @@
 | Anant Bhide | anabhide | bhide|
 | Rachel Nguyen | RN6401| pmn |
 | Arsh Arora | ARSH-ualberta |aaarora|
+
+# **Meeting Minutes**
