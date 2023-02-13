@@ -10,3 +10,5 @@
 # **Meeting Minutes**
 
 7th February 2023
+
+Everyone attended the meeting. We discussed product backlog, user interface mockup, and CRC cards.
