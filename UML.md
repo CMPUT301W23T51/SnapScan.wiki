@@ -1,2 +1,2 @@
 UML Diagram
-![SnapScan drawio](https://user-images.githubusercontent.com/101074146/224837970-aac32148-229b-444c-bbdc-84a6aed97906.png)
+![SnapScan drawio](https://github.com/CMPUT301W23T51/SnapScan/blob/main/doc/301%20project%20UML%20diagram-1.png)
